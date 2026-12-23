@@ -10,7 +10,6 @@
 #define LOWER_DELAY_MS    2000.0
 #define LOWER_DURATION_MS 5000.0
 #define TOTAL_DURATION_MS 7000.0
-
 #define TICK_MS 10
 
 int main()
