@@ -39,6 +39,7 @@ int main()
         printf("Socket creation failed!\n");
         WSACleanup();
         return 1;
+        
     }
 
     server.sin_family = AF_INET;
