@@ -151,6 +151,12 @@ while True:
 
         except ValueError:
 
-         
+            print(
+                "Invalid message:",
+                message
+            )
+
+
+while True:
     rate(30)
 
